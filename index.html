@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>abMotion — Video Editing &amp; Motion Design</title>
+<meta name="description" content="Andrew — video editor and motion designer. Cinematic edits, VFX and motion for brands and creators.">
+
+<meta property="og:title" content="abMotion — Video Editing &amp; Motion Design">
+<meta property="og:description" content="Andrew — video editor and motion designer. Cinematic edits, VFX and motion for brands and creators.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abmotion.site">
+<meta name="theme-color" content="#04060a">
+
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Ambient cinematic background -->
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="scrim" aria-hidden="true"></div>
+<div class="grain-fallback" aria-hidden="true"></div>
+
+<!-- Sequence rail: the page as a timeline -->
+<aside class="rail" id="rail" aria-hidden="true">
+  <div class="rail__track">
+    <div class="rail__ticks" id="railTicks"></div>
+    <div class="rail__markers" id="railMarkers"></div>
+    <div class="rail__fill" id="railFill"></div>
+  </div>
+</aside>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="abMotion — home">
+    <img class="brand__mark" src="assets/logo-mark.png" alt="" aria-hidden="true">
+    <span class="brand__word">abMotion</span>
+  </a>
+
+  <nav class="nav" aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="progress" id="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<main id="top">
+
+  <!-- ───────────────────────────── HERO ───────────────────────────── -->
+  <section class="section section--hero" id="hero">
+    <div class="frame" aria-hidden="true">
+      <i class="frame__c frame__c--tl"></i><i class="frame__c frame__c--tr"></i>
+      <i class="frame__c frame__c--bl"></i><i class="frame__c frame__c--br"></i>
+    </div>
+
+    <div class="hero__inner">
+      <video class="hero__mark reveal" data-d="0" src="assets/hero-mark.mp4" data-lumakey="520"
+             autoplay muted loop playsinline preload="auto"
+             aria-label="abMotion — portfolio"></video>
+
+      <h1 class="hero__title">
+        <span class="line"><span class="line__in reveal" data-d="1">Video editing</span></span>
+        <span class="line"><span class="line__in reveal" data-d="2">&amp; motion design</span></span>
+      </h1>
+
+      <div class="hero__foot">
+        <p class="lede reveal" data-d="3">
+          Hey, welcome to my portfolio called abMotion, managed by me. My name is
+          Andrew Bacik and here is everything important that you need to know about
+          my projects in the editing world.
+        </p>
+        <div class="hero__actions reveal" data-d="4">
+          <a class="btn btn--bare" href="#work">See the work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────────── WORK ───────────────────────────── -->
+  <section class="section section--work" id="work" data-marker="Work">
+    <div class="workline" aria-hidden="true">
+      <video class="workline__video" src="assets/work-line.mp4" data-lumakey="1280"
+             autoplay muted loop playsinline preload="auto"></video>
+    </div>
+
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="kicker">Selected work</p>
+        <h2 class="h2">Recent cuts</h2>
+      </div>
+
+      <div class="grid">
+
+        <article class="card reveal" data-video="assets/work1.mp4" data-title="Miami Vlog — Teaser">
+          <button class="card__media" type="button" aria-label="Play Miami Vlog — Teaser">
+            <video src="assets/work1.mp4" poster="assets/work1-poster.jpg" muted loop playsinline preload="none"></video>
+            <span class="card__overlay" aria-hidden="true">
+              <span class="card__label">Miami lifestyle</span>
+              <span class="card__cue"><span class="card__tri"></span> Play</span>
+            </span>
+            <span class="card__tint" aria-hidden="true"></span>
+          </button>
+          <div class="card__meta">
+            <div class="card__head">
+              <h3 class="card__title">Miami Vlog — Teaser</h3>
+              <button class="card__open" type="button" aria-label="Play Miami Vlog — Teaser">
+                Play <span class="card__tri" aria-hidden="true"></span>
+              </button>
+            </div>
+            <p class="card__desc">Social teaser cut to music, with animated type over graded travel footage.</p>
+            <ul class="tags"><li>Teaser edit</li><li>Type animation</li><li>9:16</li></ul>
+          </div>
+        </article>
+
+        <article class="card reveal" data-video="assets/work2.mp4" data-title="Composite Study">
+          <button class="card__media" type="button" aria-label="Play Composite Study">
+            <video src="assets/work2.mp4" poster="assets/work2-poster.jpg" muted loop playsinline preload="none"></video>
+            <span class="card__overlay" aria-hidden="true">
+              <span class="card__label">Stairwell comp</span>
+              <span class="card__cue"><span class="card__tri"></span> Play</span>
+            </span>
+            <span class="card__tint" aria-hidden="true"></span>
+          </button>
+          <div class="card__meta">
+            <div class="card__head">
+              <h3 class="card__title">Composite Study</h3>
+              <button class="card__open" type="button" aria-label="Play Composite Study">
+                Play <span class="card__tri" aria-hidden="true"></span>
+              </button>
+            </div>
+            <p class="card__desc">Tracked light element integrated into handheld footage — comp, roto and grade.</p>
+            <ul class="tags"><li>VFX</li><li>Compositing</li><li>9:16</li></ul>
+          </div>
+        </article>
+
+        <article class="card card--wide reveal" style="--fill: url('assets/work3-fill.jpg')" data-video="assets/work3.mp4" data-title="Vlog Reel">
+          <button class="card__media" type="button" aria-label="Play Vlog Reel">
+            <video src="assets/work3.mp4" poster="assets/work3-poster.jpg" muted loop playsinline preload="none"></video>
+            <span class="card__overlay" aria-hidden="true">
+              <span class="card__label">Boat day vlog</span>
+              <span class="card__cue"><span class="card__tri"></span> Play</span>
+            </span>
+            <span class="card__tint" aria-hidden="true"></span>
+          </button>
+          <div class="card__meta">
+            <div class="card__head">
+              <h3 class="card__title">Vlog Reel</h3>
+              <button class="card__open" type="button" aria-label="Play Vlog Reel">
+                Play <span class="card__tri" aria-hidden="true"></span>
+              </button>
+            </div>
+            <p class="card__desc">Talking-head vlog cut with animated captions, paced to hold attention the whole way through.</p>
+            <ul class="tags"><li>Long-form</li><li>Captions</li><li>Widescreen</li></ul>
+          </div>
+        </article>
+
+      </div>
+
+      <a class="work__more" href="https://drive.google.com/drive/folders/1JB0_f5hqCn_GrSdPMKHF4UCUydGcydhn?usp=sharing" target="_blank" rel="noopener">
+        <span>Everything else on Google Drive</span>
+        <span class="work__more-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ─────────────────────── WHAT I DO ─────────────────────── -->
+  <section class="section section--caps" id="capabilities" data-marker="Services">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="kicker">What I do</p>
+        <h2 class="h2">Four different<br><span class="nowrap">styles/categories</span></h2>
+      </div>
+
+      <div class="caps-wrap">
+        <div class="capsline" aria-hidden="true">
+          <video class="capsline__video" src="assets/caps-mark.mp4" data-lumakey="460"
+                 autoplay muted loop playsinline preload="auto"></video>
+        </div>
+
+        <ul class="caps">
+        <li class="cap reveal">
+          <div class="cap__body">
+            <h3>Advertisement editing</h3>
+            <p>VFX is really my favourite thing I can possibly work on. I like to create the right rhythm that holds to the last frame.</p>
+          </div>
+        </li>
+        <li class="cap reveal">
+          <div class="cap__body">
+            <h3>Motion design</h3>
+            <p>Motion graphics, 2d, 3d — that’s all mine. I have a lot of fun with animating objects and bringing dry pieces to life.</p>
+          </div>
+        </li>
+        <li class="cap reveal">
+          <div class="cap__body">
+            <h3>VFX &amp; compositing</h3>
+            <p>Tracking, roto and putting elements into a shot so they actually belong there. Getting a comp to sit right is what I’ll happily lose hours to.</p>
+          </div>
+        </li>
+        <li class="cap reveal">
+          <div class="cap__body">
+            <h3>Long-form</h3>
+            <p>Vlogs and short documentaries. A long runtime is its own game. It lives on structure and pacing, and on keeping someone watching to the end.</p>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────────── ABOUT ───────────────────────────── -->
+  <section class="section section--about" id="about" data-marker="About">
+    <div class="wrap about">
+      <div class="about__left reveal">
+        <p class="kicker">About</p>
+        <img class="about__mark" src="assets/logo-mark.png" alt="" aria-hidden="true">
+      </div>
+      <div class="about__right">
+        <p class="about__lead reveal">
+          I’m Andrew, a seventeen-year-old video editor and motion designer.
+        </p>
+        <p class="about__body reveal">
+          Most of my work is VFX, motion design and advertisement editing, but I take on longer
+          pieces too, vlogs and short documentaries. I’d rather chase originality than whatever’s
+          trending, so everything I make leans cinematic. Look through the work, then get in touch
+          and let’s make some fire project together.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────────── CONTACT ───────────────────────────── -->
+  <section class="section section--contact" id="contact" data-marker="Contact">
+    <div class="wrap contact">
+      <video class="contact__frame" src="assets/logo-anim.mp4" data-lumakey="460" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+
+      <div class="contact__inner">
+        <p class="kicker reveal">Contact</p>
+        <h2 class="contact__title reveal">Let’s work<br>together.</h2>
+        <a class="contact__mail reveal" href="mailto:abmotionn@gmail.com">abmotionn@gmail.com</a>
+
+        <ul class="social reveal">
+          <li><a href="https://instagram.com/abmotionn" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://youtube.com/@ABMotion-f3b" target="_blank" rel="noopener">YouTube <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://drive.google.com/drive/folders/1JB0_f5hqCn_GrSdPMKHF4UCUydGcydhn?usp=sharing" target="_blank" rel="noopener">Portfolio <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© 2026 abMotion</span>
+</footer>
+
+<!-- Fullscreen player for the work pieces -->
+<div class="player" id="player" hidden>
+  <button class="player__close" id="playerClose" type="button" aria-label="Close">Close</button>
+  <p class="player__title" id="playerTitle"></p>
+  <video class="player__video" id="playerVideo" controls playsinline preload="auto"></video>
+</div>
+
+<script src="background.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
